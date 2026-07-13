@@ -1,5 +1,9 @@
 # Day 1
+
+
 **Java**
+
+
 What is the difference between JDK, JRE and JVM?
 **JDK - "All the complete kit will be in it".**
 **JRE - It supports our program run in any environment.**
