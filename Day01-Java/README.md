@@ -1,31 +1,123 @@
-# Day 1
+# Day 1 – Setting Up My Production-Ready QA Automation Workspace
 
+## Objective
 
-**Java**
+Today I completed the setup of my Java Automation Development Environment as the foundation for becoming a Full Stack QA Engineer.
 
-_**What is the difference between JDK, JRE and JVM?**_
+---
 
-**JDK - "All the complete kit will be in it".**
-**JRE - It supports our program run in any environment.**
-**JVM - It converts our program code to binary code to make system understands the commands we provide.**
+## Technologies Installed
 
-**_Why Java is platform independent?_**
+- Java JDK 17
+- IntelliJ IDEA Community Edition
+- Apache Maven
+- Git
+- GitHub
 
-**Java is Independent of platforms because once you write the code, it can run any environment like windows, mac or Linux.**
+---
 
-_**What is Bytecode?**_
+## Project Created
 
-**Bytecode - System can read only binary digits so our program in any programming language can be converted into bytecode that makes the system communicates with our provided actions.**
+Project Name
 
-_**Why Selenium Projects mostly uses Maven?**_
+automation-framework
 
-**Maven automates the dependency management system, it handles all the dependencies with a signle file intead of downloand a lot of .jar files.**
+---
 
-_**Why companies use Git?**_
+## Folder Structure
 
-**Git can be used for source code management. So it can track and maintain all the changes made to the code for easy maintainance and optimization.**
+```
+automation-framework
+│
+├── src
+│   ├── main
+│   └── test
+│
+├── pom.xml
+├── .gitignore
+└── target
+```
 
+---
 
+## What I Learned
+
+### Java
+
+Java is the primary programming language used to build automation frameworks.
+
+### Maven
+
+Maven is a build automation and dependency management tool.
+
+It helps to
+
+- Download dependencies
+- Compile code
+- Execute tests
+- Package applications
+
+### IntelliJ IDEA
+
+A professional IDE used for Java development with built-in Maven and Git support.
+
+### Git
+
+Git is a distributed version control system that tracks code changes and supports collaboration.
+
+---
+
+## Maven Lifecycle Commands
+
+```bash
+mvn clean
+mvn compile
+mvn test
+mvn package
+```
+
+---
+
+## Best Practices
+
+- Keep project structure clean.
+- Use `.gitignore` to exclude generated files.
+- Commit meaningful changes.
+- Verify tool installations before starting development.
+
+---
+
+## Challenges
+
+- Configuring Maven correctly.
+- Understanding the Maven project structure.
+
+---
+
+## Key Takeaways
+
+- Every automation framework begins with a properly configured development environment.
+- Maven simplifies dependency management.
+- Git enables version control and collaboration.
+- A clean project structure improves maintainability.
+
+---
+
+## Next Steps
+
+- Learn Java concepts required for automation.
+- Build reusable utility classes.
+- Prepare for Selenium automation.
+
+---
+
+## Skills Gained
+
+- Java Environment Setup
+- Maven Project Creation
+- Git Basics
+- GitHub Repository Management
+- IntelliJ IDEA Configuration
 
 
 
